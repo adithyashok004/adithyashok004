@@ -15,7 +15,7 @@
 - 🤖 Passionate about AI, Machine Learning, NLP, and Healthcare AI
 - 🌱 Currently learning **LLMs, RAG, MLOps, and Cloud Deployment**
 - 💡 Interested in solving real-world problems using AI
-- 📫 Reach me at: **YOUR_EMAIL**
+- 📫 Reach me at: **adithyaashok004@gmail.com**
 
 ---
 
@@ -76,7 +76,7 @@ Generative AI framework for de novo drug design with drug-likeness evaluation, t
 ## 🌐 Connect with Me
 
 <p align="left">
-<a href="www.linkedin.com/in/adithya-ashok-8a4ab82b1" target="_blank">
+<a href="https://www.linkedin.com/in/adithya-ashok-8a4ab82b1/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
